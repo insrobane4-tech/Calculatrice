@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CALCULATRICE</title>
+    <link rel="stylesheet" href="calculatrice.css">
+</head>
+<style>
+    body{
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: white;
+
+}
+#calculatrice{
+    font-family: Arial, sans-serif;
+    background-color: lightblue;
+    border-radius: 15px;
+    max-width: 456px;
+    overflow: hidden;
+
+}
+#display{
+    width: 100%;
+    padding: 20px;
+    font-size: 5rem;
+    text-align: left;
+    border: none;
+    background-color: lightcoral;
+
+
+}
+#keys{
+    display: grid;
+    gap: 10px;
+    padding: 25px;
+    grid-template-columns: repeat(4, 1fr);
+}
+button{
+    width: 50px;
+    height: 50px;
+    border-radius: 50px;
+    border: none;
+    background-color:lightpink;
+    color: white;
+    font-size: 3rem;
+    font-weight: bold;
+    cursor: pointer;
+
+
+}
+</style>
+<body>
+    <div id="calculatrice">
+        <input id="display">
+        <div id="keys">
+            <button onclick="appendToDispplay('+')">+</button>
+            <button onclick="appendToDispplay('7')">7</button>
+            <button onclick="appendToDispplay('8')">8</button>
+            <button onclick="appendToDispplay('9')">9</button>
+            <button onclick="appendToDispplay('-')">-</button>
+            <button onclick="appendToDispplay('4')">4</button>
+            <button onclick="appendToDispplay('5')">5</button>
+            <button onclick="appendToDispplay('6')">6</button>
+            <button onclick="appendToDispplay('*')">*</button>
+            <button onclick="appendToDispplay('1')">1</button>
+            <button onclick="appendToDispplay('2')">2</button>
+            <button onclick="appendToDispplay('3')">3</button>
+            <button onclick="appendToDispplay('/')">/</button>
+            <button onclick="appendToDispplay('0')">0</button>
+            <button onclick="appendToDispplay('.')">.</button>
+            <button onclick="calculer()">=</button>
+            <button onclick="clearDispplay()">C</button>
+        </div>
+    </div>
+  
+    
+</body>
+<script src="Calculatrice.js"></script>
+</html>
